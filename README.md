@@ -1,0 +1,1 @@
+A React-based password generator that dynamically creates secure passwords based on user-defined length, numbers, and special characters. It leverages useState, useCallback, and useEffect to automatically regenerate passwords whenever parameters change
